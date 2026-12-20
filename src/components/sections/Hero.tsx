@@ -70,7 +70,7 @@ const Hero = () => {
 
           <motion.div className="hero-buttons" {...stagger(4)}>
             <motion.a
-              href="https://drive.google.com/file/d/1EOaiuHoniGfGlHm_bl2jqezRbZnBIWGf/view?usp=sharing"
+              href="https://drive.google.com/file/d/16x8pnRiwMidrLQgOUkrY8eTbDtoUPjfp/view?usp=drivesdk"
               target="_blank"
               rel="noreferrer"
               className="btn-primary"

@@ -4,6 +4,16 @@ import { ExternalLink, GitBranch } from "lucide-react";
 
 const allProjects = [
   {
+    title: "Business App Foundation V1.0",
+    desc: "Modular monolith enterprise foundation with JWT access/refresh tokens, configurable RBAC, and user, organisation, role and permission management.",
+    tags: ["Java 21", "Spring Boot", "Spring Modulith", "Spring Security", "React", "TypeScript"],
+    category: "fullstack",
+    gradient: "from-amber-600/25 to-blue-600/10",
+    border: "rgba(245,158,11,0.3)",
+    glow: "rgba(245,158,11,0.35)",
+    headerColor: "linear-gradient(135deg,#92400e,#1e40af)",
+  },
+  {
     title: "AI-Powered DB Schema Visualizer",
     desc: "AI-powered platform for creating optimized database schemas, ER diagrams, and system architecture designs.",
     tags: ["React Flow", "TypeScript", "Spring Boot", "AI"],
